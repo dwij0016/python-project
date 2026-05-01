@@ -1,0 +1,22 @@
+def task():
+    tasks = []
+    print('-----welcome to the task management app-----')
+
+    total_task = int(input('the no. of tasks are= '))
+    for i in range(1,total_task+1):
+        task_name = input(f'enter the no. of tasks, {i} = ')
+        tasks.append(task_name)
+
+    print(f'the entered tasks are {tasks}')
+
+    while True:
+        operation = int(input('the available options are:-\n1:-add\n2:-update\n3:-view\n4:-delete\n5:-exit'))
+
+        def a():
+            add = input('enter a new task = ')
+            tasks.append(add)
+            print(f'the new avaiable task {add} is added')
+
+        if operation == 1:
+            a()
+task()
