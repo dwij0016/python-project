@@ -36,4 +36,14 @@ def task():
 
         if operation == 3:
             v()
+
+        def d():
+            del_val = input('enter the task you want to delete = ')
+            if del_val in tasks:
+                ind = tasks.index(del_val)
+                del tasks[ind]
+                print(f'the task {del_val} is deleted')
+
+        if operation == 4:
+            d()
 task()
