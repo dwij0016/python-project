@@ -10,15 +10,13 @@ def task():
     print(f'the entered tasks are {tasks}')
 
     while True:
-        operation = int(input('the available options are:-\n1:-add\n2:-update\n3:-view\n4:-delete\n5:-exit'))
+        operation = int(input('the available options are:-\n1:-add\n2:-update\n3:-view\n4:-delete\n5:-exit\n'))
 
         def a():
             add = input('enter a new task = ')
             tasks.append(add)
             print(f'the new avaiable task {add} is added')
 
-        if operation == 1:
-            a()
 
         def u():
             update_val = input('input the task you want to update = ')
@@ -28,14 +26,11 @@ def task():
                 tasks[index] = new_val
                 print(f'the task {new_val} is now updated')
 
-        if operation == 2:
-          u()
 
         def v():
             print(f'the total avaiable tasks are = {tasks}')
 
-        if operation == 3:
-            v()
+
 
         def d():
             del_val = input('enter the task you want to delete = ')
@@ -44,6 +39,30 @@ def task():
                 del tasks[ind]
                 print(f'the task {del_val} is deleted')
 
-        if operation == 4:
+
+        def e():
+            print('the application is now closed')
+            
+
+
+        if operation == 1:
+            a()
+
+        elif operation == 2:
+          u()
+
+        elif operation == 3:
+            v()
+
+        elif operation == 4:
             d()
+
+        elif operation == 5:
+            e()
+            break
+
+        else:
+            print('invalid')
+
 task()
+
