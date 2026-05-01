@@ -30,4 +30,10 @@ def task():
 
         if operation == 2:
           u()
+
+        def v():
+            print(f'the total avaiable tasks are = {tasks}')
+
+        if operation == 3:
+            v()
 task()
