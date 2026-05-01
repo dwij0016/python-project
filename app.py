@@ -19,4 +19,15 @@ def task():
 
         if operation == 1:
             a()
+
+        def u():
+            update_val = input('input the task you want to update = ')
+            if update_val in tasks:
+                new_val = input('input the name of the new task = ')
+                index = tasks.index(update_val)
+                tasks[index] = new_val
+                print(f'the task {new_val} is now updated')
+
+        if operation == 2:
+          u()
 task()
